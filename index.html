@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Khusus</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Courier New', Courier, monospace;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 600px;
+      padding: 20px;
+    }
+
+    .header {
+      color: #ff0000;
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #ff0000;
+      letter-spacing: 2px;
+    }
+
+    .message {
+      color: #fff;
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+
+    /* ==== LOGO BESAR & PURE ==== */
+    .logo {
+      margin-bottom: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .logo img {
+      width: 250px;   /* Ukuran lebih besar */
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .audio-player {
+      margin-top: 20px;
+    }
+
+    audio {
+      width: 100%;
+      max-width: 300px;
+      background: #222;
+      border-radius: 10px;
+    }
+
+    .footer {
+      font-size: 0.9em;
+      margin-top: 40px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="logo">
+      <img src="https://i.ibb.co/1tddx7mV/Screenshot-20251020-211814-1.jpg" alt="Logo">
+    </div>
+
+    <div class="header">
+      시스템이인사드려요!
+    </div>
+
+    <div class="message">
+      <br>센터서 인사드립다<br>
+      
+    </div>
+
+    <div class="audio-player">
+      <audio controls autoplay loop>
+        <source src="리플러브.mp3" type="audio/mpeg">
+        
+      </audio>
+    </div>
+
+    <div class="footer">
+      
+    </div>
+  </div>
+
+</body>
+</html>
